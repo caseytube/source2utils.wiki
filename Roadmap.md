@@ -6,3 +6,4 @@ Current Features Being Considered:
 * Support for Water Textures
 * When HL:A comes out, check for eye shaders and implement them
 * Add a more robust error system
+* Once stable, a GUI might be in order
